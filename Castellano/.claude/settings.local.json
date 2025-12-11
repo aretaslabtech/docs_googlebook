@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(wc:*)",
+      "Bash(tail:*)",
+      "Bash(python format_code.py:*)",
+      "Bash(python format_code_a2a.py:*)",
+      "Bash(python format_ch15.py:*)",
+      "Read(//d/Desarrollo/book/**)",
+      "Bash(python translate_ch16_final.py:*)",
+      "Bash(grep:*)",
+      "Bash(python format_ch16_code.py:*)",
+      "Bash(python translate_ch17_main.py:*)",
+      "Bash(python translate_ch17_remaining.py:*)",
+      "Bash(python translate_ch17_final.py:*)",
+      "Bash(python format_ch17_code.py:*)",
+      "Bash(python translate_ch19_main.py:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
